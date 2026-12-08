@@ -1,0 +1,70 @@
+{
+  "username": "VrushtiSomaiya",
+  "updated_at": "2026-12-07",
+  "source": "public_rest",
+  "is_sample": false,
+  "followers": 1,
+  "stars": 0,
+  "repos": 9,
+  "commits": 33,
+  "prs": 3,
+  "issues": 0,
+  "total_contribs": 33,
+  "rank": "B",
+  "repo_list": [
+    {
+      "name": "automated-store",
+      "desc": "",
+      "lang": "Code",
+      "stars": 0,
+      "pushed": "2026-10-07",
+      "url": "https://github.com/VrushtiSomaiya/automated-store"
+    },
+    {
+      "name": "Salary-management",
+      "desc": "",
+      "lang": "TypeScript",
+      "stars": 0,
+      "pushed": "2026-09-14",
+      "url": "https://github.com/VrushtiSomaiya/Salary-management"
+    },
+    {
+      "name": "uniblox-assignment",
+      "desc": "",
+      "lang": "TypeScript",
+      "stars": 0,
+      "pushed": "2026-06-04",
+      "url": "https://github.com/VrushtiSomaiya/uniblox-assignment"
+    },
+    {
+      "name": "jovian-tech-labs",
+      "desc": "",
+      "lang": "JavaScript",
+      "stars": 0,
+      "pushed": "2025-12-31",
+      "url": "https://github.com/VrushtiSomaiya/jovian-tech-labs"
+    },
+    {
+      "name": "Cyborg-music-website",
+      "desc": "",
+      "lang": "Code",
+      "stars": 0,
+      "pushed": "2023-07-26",
+      "url": "https://github.com/VrushtiSomaiya/Cyborg-music-website"
+    },
+    {
+      "name": "PLAYHOUSE",
+      "desc": "",
+      "lang": "HTML",
+      "stars": 0,
+      "pushed": "2022-04-24",
+      "url": "https://github.com/VrushtiSomaiya/PLAYHOUSE"
+    }
+  ],
+  "achievements": [
+    {
+      "name": "Pull Shark",
+      "tier": 2
+    }
+  ]
+}
